@@ -41,9 +41,9 @@ async def setup(bot: Bot, dp: Dispatcher):
             return
 
         text = (
-            f"<b>{service['name']}</b>\\n\\n"
-            f"{service.get('description', 'Описание скоро появится.')}\\n\\n"
-            f"⏱ Длительность: {service.get('duration_minutes', 'уточняется')} мин.\\n"
+            f"<b>{service['name']}</b>\n\n"
+            f"{service.get('description', 'Описание скоро появится.')}\n\n"
+            f"⏱ Длительность: {service.get('duration_minutes', 'уточняется')} мин.\n"
             f"💳 Стоимость сеанса: {service.get('session_price', 'уточняется')} ₽"
         )
         keyboard = InlineKeyboardMarkup(inline_keyboard=[
